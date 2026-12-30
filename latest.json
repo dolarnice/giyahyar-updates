@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "appId": "com.giyahyar.app",
+  "versionCode": 0,
+  "versionName": "",
+  "releaseDate": "",
+  "minAndroidVersionCode": 0,
+  "minSupportedVersionCode": 0,
+  "forceUpdate": false,
+  "releaseNotes": "",
+  "publishedChannels": [],
+  "channels": {
+    "bazaar": {
+      "published": false,
+      "storeUrl": "",
+      "downloadUrl": ""
+    },
+    "myket": {
+      "published": false,
+      "storeUrl": "",
+      "downloadUrl": ""
+    },
+    "direct": {
+      "published": false,
+      "downloadUrl": "",
+      "sha256": ""
+    }
+  }
+}
